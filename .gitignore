@@ -1,0 +1,28 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+dist/
+build/
+
+# Data never ships: exports, reports, captures
+*.csv
+*.xlsx
+*.xls
+*.pdf
+*.har
+*.log
+output/
+
+# Secrets / local config
+.env
+.env.*
+config.local.*
+*.url
+
+.vscode/
+.idea/
+.claude/
+Thumbs.db
+.DS_Store
