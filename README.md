@@ -9,6 +9,10 @@ A Python tool and a Power Automate flow that take repetitive reporting chores of
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 ![Built with Claude Code](https://img.shields.io/badge/Built%20with-Claude%20Code-D97757?logo=anthropic&logoColor=white)
 
+<!-- showcase:banner:start -->
+> 🧭 Part of **Abdul Raqeeb Khatri's portfolio**: [📂 Hub](https://github.com/Ark310/portfolio) · [🌐 Site](https://ark310.github.io) · [💼 Experience](https://github.com/Ark310/experience)
+<!-- showcase:banner:end -->
+
 ## Overview
 
 Every week someone exported tickets from the support portal, filtered them in Excel, bucketed them by how late they were and typed the numbers into a management summary. Every morning someone checked how many clients were waiting on a reply. This repo collects the pieces written to automate those jobs. The monthly report exports live in their own repo, [monthly-reports-automation](https://github.com/Ark310/monthly-reports-automation).
@@ -17,6 +21,19 @@ Every week someone exported tickets from the support portal, filtered them in Ex
 |---|---|---|
 | [`scripts/weekly-ticket-aging-report/`](scripts/weekly-ticket-aging-report/) | Two exports + last week's numbers → four-sheet Excel aging summary | working tool |
 | [`flows/`](flows/) | Daily Power Automate reminder built on [tickets-due-response-monitor](https://github.com/Ark310/tickets-due-response-monitor) | description only |
+
+<!-- showcase:why-impact:start -->
+## 💡 Why I Built It
+
+Every week someone bucketed late tickets in Excel by hand, and every morning someone checked how many clients were waiting on a reply.
+
+## 📈 Impact
+
+- The weekly aging summary is generated from two exports and last week's numbers.
+- The daily check became a Power Automate reminder built on the due-response monitor.
+
+`weekly + daily chores automated`
+<!-- showcase:why-impact:end -->
 
 ## Features
 
@@ -73,3 +90,11 @@ The weekly report reads column positions from the portal's export layout (see it
 Author: **Abdul Raqeeb Khatri** · `git clone https://github.com/Ark310/office-automation-scripts.git`
 
 <sub>History was reconstructed from the original files' modification times. The flow's tenant, environment and workflow IDs are omitted.</sub>
+
+<!-- showcase:footer:start -->
+---
+
+<p align="center"><a href="https://github.com/Ark310/portfolio">← Back to the portfolio hub</a> · <a href="https://ark310.github.io">Interactive site</a> · <a href="https://github.com/Ark310/experience">Experience</a></p>
+
+**Related projects:** [Weekly Time Reports](https://github.com/Ark310/weekly-time-reports) · [Resource Matrix](https://github.com/Ark310/resource-matrix) · [Support Portal Dashboard Widgets](https://github.com/Ark310/support-portal-dashboard-widgets)
+<!-- showcase:footer:end -->
